@@ -1,0 +1,5 @@
+my_label_studio
+runs
+Thai coin Detection.v1i.yolov8
+*.pt
+.python-version
