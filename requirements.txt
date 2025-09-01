@@ -22,12 +22,16 @@ idna==3.10
     # via requests
 jinja2==3.1.6
     # via torch
+joblib==1.5.2
+    # via scikit-learn
 kiwisolver==1.4.9
     # via matplotlib
 markupsafe==3.0.2
     # via jinja2
 matplotlib==3.10.6
-    # via ultralytics
+    # via
+    #   seaborn
+    #   ultralytics
 mpmath==1.3.0
     # via sympy
 networkx==3.5
@@ -39,7 +43,10 @@ numpy==1.26.4
     #   matplotlib
     #   opencv-python
     #   opencv-python-headless
+    #   pandas
+    #   scikit-learn
     #   scipy
+    #   seaborn
     #   torchvision
     #   ultralytics
     #   ultralytics-thop
@@ -49,6 +56,8 @@ opencv-python-headless==4.11.0.86
     # via -r requirements.in
 packaging==25.0
     # via matplotlib
+pandas==2.3.2
+    # via seaborn
 pillow==11.3.0
     # via
     #   matplotlib
@@ -63,17 +72,29 @@ py-cpuinfo==9.0.0
 pyparsing==3.2.3
     # via matplotlib
 python-dateutil==2.9.0.post0
-    # via matplotlib
+    # via
+    #   matplotlib
+    #   pandas
+pytz==2025.2
+    # via pandas
 pyyaml==6.0.2
     # via ultralytics
 requests==2.32.5
     # via ultralytics
+scikit-learn==1.7.1
+    # via -r requirements.in
 scipy==1.16.1
-    # via ultralytics
+    # via
+    #   scikit-learn
+    #   ultralytics
+seaborn==0.13.2
+    # via -r requirements.in
 six==1.17.0
     # via python-dateutil
 sympy==1.14.0
     # via torch
+threadpoolctl==3.6.0
+    # via scikit-learn
 torch==2.2.2
     # via
     #   torchvision
@@ -83,6 +104,8 @@ torchvision==0.17.2
     # via ultralytics
 typing-extensions==4.15.0
     # via torch
+tzdata==2025.2
+    # via pandas
 ultralytics==8.3.190
     # via -r requirements.in
 ultralytics-thop==2.0.16
